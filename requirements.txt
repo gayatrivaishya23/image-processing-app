@@ -1,0 +1,5 @@
+flask
+numpy
+streamlit
+opencv-python-headless
+Pillow
